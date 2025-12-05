@@ -24,3 +24,11 @@ Comunitatea noastră a decis să creăm grupul `@EMCOMMYO`, care pur și simplu 
 ## VARA
 
 S-a testat Vara Chat și VarAC.
+
+## Alte informații utile
+
+- [Comunicații de urgență - IARU (regiunea 1)](https://www.iaru-r1.org/about-us/committees-and-working-groups/emcomm/)
+  - [Frecvențe oficiale recomandate pentru comunicații de urgență in Regiunea 1 IARU](https://www.iaru-r1.org/about-us/committees-and-working-groups/emcomm/emergency-communications-frequencies/)
+  - [Ghidul IARU pentru telecomunicațiile de urgență (română / traducere de Francisc Grünberg, YO4PX)](http://www.iaru-r1.org/wp-content/uploads/2019/09/GHIDUL-IARU-PENTRU-TELECOMUNICATIILE-DE-URGENTA.pdf)
+  - [Procedurile de operare internaţionale în unde scurte pentru situaţii de urgenţe IARU HF](http://www.iaru-r1.org/wp-content/uploads/2019/09/EmergencyCommsProcedureRomanian.pdf)
+- [Band Plans](https://www.iaru-r1.org/on-the-air/band-plans/)
